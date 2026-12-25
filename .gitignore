@@ -1,0 +1,7 @@
+﻿build/
+out/
+ci_dl*/
+*.exe
+*.o
+*.a
+

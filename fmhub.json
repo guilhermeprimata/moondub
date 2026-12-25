@@ -1,0 +1,6 @@
+{
+  "what": "Ragga Dub & Kingston Sound System groovebox firmware for M-VAVE FM-1 (FM-1_707) with 4 tracks (One-Drop/Steppers Drums, Heavy Sub Bass, Skank Organ/Guitar, Dub Siren/Horn), 72 presets, 27-key CHOP, and 16-bar Dub Desk Auto-Mix.",
+  "kinds": ["synth", "dub", "groovebox"],
+  "play": "https://audiotech.projetoprimata.com/moondub/",
+  "verify": "hub-7656c444"
+}
