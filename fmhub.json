@@ -6,5 +6,7 @@
     "groovebox"
   ],
   "play": "https://audiotech.projetoprimata.com/moondub/",
-  "verify": "hub-e60cb510"
+  "verify": "hub-e60cb510",
+  "image": "docs/card.png",
+  "color": "#22DD66"
 }
